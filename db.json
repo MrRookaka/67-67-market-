@@ -1,8 +1,11 @@
 {
     "users": [
-    
+        {
+            "id": 2,
+            "name": "Yuriy",
+            "surname": "Perehniak",
+            "photo_url": "",
+            "balance": 3000
+        }
     ]
-        
-           
-        
 }
